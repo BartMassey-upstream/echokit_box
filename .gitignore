@@ -2,3 +2,5 @@
 /.embuild
 /target
 /Cargo.lock
+/echokit-fw
+/echokit-fw-dist
