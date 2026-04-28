@@ -137,7 +137,7 @@ impl AFE {
             if result.vad_cache_size > 0 {
                 let data_ = std::slice::from_raw_parts(
                     result.vad_cache,
-                    result.vad_cache_size as usize / 2,
+                    result.vad_cache_size as usize,
                 );
                 // log::info!(
                 //     "Using vad cache len: {} {}ms",
